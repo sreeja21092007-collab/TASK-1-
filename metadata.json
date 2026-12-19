@@ -1,0 +1,6 @@
+{
+  "name": "ShopSphere",
+  "description": "ShopSphere is a full-stack e-commerce storefront featuring dynamic product search and filtering, persistent shopping cart, user authentication, Cash on Delivery checkout, and order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
